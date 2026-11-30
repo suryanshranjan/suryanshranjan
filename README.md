@@ -1,66 +1,43 @@
-<h1 align="center">Hi, I'm Suryansh Ranjan 👋</h1>
+# Suryansh Ranjan
 
-<p align="center">
-  <b>Co-Founder @ <a href="https://barternow.in">BarterNow</a></b><br/>
-  I build production systems end to end: data models, backend services, cloud pipelines and LLM tooling.<br/>
-  🌐 <a href="https://suryanshranjan.me"><b>suryanshranjan.me</b></a> · my portfolio, built as an operating system. Open it on your phone.
-</p>
+**Founder | Software Engineer | Product Builder**
 
-<p align="center">
-  <a href="https://suryanshranjan.me"><img src="https://img.shields.io/badge/Portfolio-suryanshranjan.me-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio: suryanshranjan.me"/></a>
-  <a href="https://linkedin.com/in/suryanshranjan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:suryanshranjan21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://barternow.in"><img src="https://img.shields.io/badge/BarterNow-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BarterNow"/></a>
-  <img src="https://img.shields.io/badge/Ghaziabad,%20India-1F3A68?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Ghaziabad, India"/>
-</p>
+I co-founded BarterNow after closing sponsorships for college events. I wanted brands and organisers to be able to look at one agreement and see what had actually been delivered.
 
----
+## Current ventures
 
-### 💼 Experience
+**BarterNow · Co-founder and Founding Engineer**  
+I build our AI-powered youth marketing platform and work directly with sponsors. Brands can find events that fit their audience, agree on terms, pay organisers, and review proof of delivery. We’re bringing online creator campaigns into the same workspace as offline sponsorships. [Product](https://barternow.in/) · [Creator early access](https://barternow.in/creators/early-access)
 
-**Co-Founder, Sales & Product · [BarterNow](https://barternow.in)** &nbsp;·&nbsp; *Dec 2025 – Present*<br/>
-The platform where brands find, contract, pay and measure event and creator sponsorships in one workflow.
-- Architected the platform and lead sales; 125+ organizations signed up and 70+ events listed across India.
-- Own the data foundation: PostgreSQL schemas, validation workflows, event and funnel modeling, and analytical SQL that replaced manual reporting.
-- Run CI/CD with GitHub Actions and ship Dockerized services to **AWS** and **Azure**; every pull request is built, tested and deployed.
-- Keep the supply chain patched with **Dependabot** vulnerability tracking and automated update PRs.
-- Build **MCP servers** and LLM integrations that connect models to real data and internal tools.
+**Hive · Telegram-first AI assistant**  
+I’m building a personal assistant that takes a task on Telegram, coordinates coding agents, and asks before opening a pull request. A Python dispatcher routes the work and SQLite remembers where it paused. I test the workflows on controlled fixtures and publish the failures alongside the successes. [Repository](https://github.com/suryanshranjan/hive) · [End-to-end experiment](https://github.com/suryanshranjan/hive/blob/main/gates/gate107/RESULTS.md)
 
-**Software Engineer · Autodesk** &nbsp;·&nbsp; *Jul 2026 – Present*
-- 2nd place in Autodesk's internal hackathon: gesture- and voice-controlled interaction for an Autodesk product.
+## Selected projects
 
-**Strategic Advisor · [Contral.ai](https://contral.ai)** &nbsp;·&nbsp; *Jan – Jul 2026*
-- AI coding IDE that teaches while you build. Helped it reach 500 daily active users and 5,000+ downloads; its AppSumo launch crossed **$1,000 in the first 6 hours**.
+- **askwhy** records the reasoning behind an agent’s edit in Git notes. Pick a line and trace it back to the decision and the checks that supported it. [Code](https://github.com/suryanshranjan/askwhy) · [npm](https://www.npmjs.com/package/askwhy)
+- **whoelse** catches a problem I care about when agents work in parallel. If one branch renames a function while another adds a caller, it flags the clash while both agents can still fix it. [Code and demo](https://github.com/suryanshranjan/whoelse)
+- **Brand Extractor** helps answer a question I’ve researched by hand. Which sponsors can I find in an event’s Instagram posts? It looks for evidence in captions, partnership labels, and text on posters. [Code and setup](https://github.com/suryanshranjan/brand-extractor)
 
-**Business Analyst · SalesCode.ai** &nbsp;·&nbsp; *Jun – Nov 2025*
-- Ran CRM analysis for **Coca-Cola India** and handled stakeholder communication with CPG clients including Perfetti Van Melle and Dabur.
-- Wrote SQL on production eB2B/SFA data and built Power BI dashboards for business reviews.
-- Built data-quality workflows that cut manual validation by **~60%**.
+## Technical interests
 
-### 🚀 Projects
+I work in Python, TypeScript, JavaScript, and Java. BarterNow uses React, Next.js, Tailwind CSS, Node.js, and PostgreSQL. My AI work spans agent coordination, workflow automation, and retrieval-augmented generation (RAG). Two smaller projects show how I approach messy inputs and database queries. [Document processor](https://github.com/suryanshranjan/multi-agent-document-processor) · [Natural language to SQL](https://github.com/suryanshranjan/nl-to-sql)
 
-- **[hive](https://github.com/suryanshranjan/hive)** · Run your product from your phone: tell it a business goal on Telegram and a team of AI coding agents plans, builds and tests it, then hands your engineer a pull request. Backed by **107 pre-registered experiments**; **95%** hidden-test correctness with its intent layer, vs 53% without.
-- **[askwhy](https://github.com/suryanshranjan/askwhy)** · `git blame` tells you who, `git why` tells you why. Per-hunk provenance for agent-written code (Claude Code, Codex), stored in git. On [npm](https://www.npmjs.com/package/askwhy).
-- **[multi-agent-document-processor](https://github.com/suryanshranjan/multi-agent-document-processor)** · Master/sub-agent pipeline that masks PII, classifies and token-reduces documents before LLM calls. FastAPI, NVIDIA NIM, Redis.
-- **[nl-to-sql](https://github.com/suryanshranjan/nl-to-sql)** · Ask PostgreSQL questions in plain English, with schema-aware SQL generation and read-only guardrails.
-- **[brand-extractor](https://github.com/suryanshranjan/brand-extractor)** · Finds the brands that sponsor or partner with an Instagram account. CLI, REST API and dashboard.
+## Achievements
 
-### 🎓 Education
+- Helped organise **HackHaven 2.0**, ABES Engineering College’s first 24-hour hackathon, and personally closed sponsors for the event. [Event](https://hackhaven2.devfolio.co/) · [Organiser’s account](https://www.linkedin.com/posts/deepanshu-kaushik-174059297_hackhaven2-gdgabesec-hackathonexperience-activity-7328435097664143361-Wj-h)
+- BarterNow was selected for the **Google for Startups Cloud Program**. [BarterNow’s programme listing](https://barternow.in/)
 
-**B.Tech, Computer Science & Engineering** · ABES Engineering College · *2026*
+<details>
+<summary>Experience and education</summary>
 
-### 🧰 Tech Stack
+- **BarterNow** · Co-founder, founding engineer, and sales lead · Dec 2025–present. My work includes the PostgreSQL data model, sponsorship reporting, deployment pipelines, and tools that connect AI assistants to product data.
+- **Autodesk** · Software Engineer · Jul 2026–present. Placed second in an internal hackathon with a gesture- and voice-controlled interface.
+- **Contral.ai** · Strategic Advisor · Jan–Jul 2026. Advised the team building an AI coding environment that teaches as you work. [Contral](https://contral.ai)
+- **SalesCode.ai** · Business Analyst · Jun–Nov 2025. Analysed CRM data for Coca-Cola India and built SQL and Power BI reporting for consumer-goods teams.
+- **ABES Engineering College** · B.Tech in Computer Science & Engineering · 2026.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,java,ts,nodejs,express,spring,fastapi,nextjs&perline=8" alt="Languages and frameworks"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,prisma,aws,azure,docker,githubactions,git&perline=10" alt="Data, cloud and DevOps"/>
-</p>
+[Earlier profile and full work history](https://github.com/suryanshranjan/suryanshranjan/blob/39dd9ead3848b14cdcb34190d01438c47200c185/README.md)
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-191919?style=flat&logo=anthropic&logoColor=white) ![LLMs](https://img.shields.io/badge/LLM%20Integration-76B900?style=flat&logo=nvidia&logoColor=white) ![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=flat&logo=dependabot&logoColor=white)
+</details>
 
-### 🏆 Highlights
-
-- 🤝 Closed **50+ brands** as sponsors by hand over 3+ years, including GitHub, Polygon, Solana and Physics Wallah
----
-
-<p align="center"><i>📌 My work is in the pinned repositories below. Always happy to talk data, backend and AI tooling.</i></p>
+Ghaziabad, India · [Portfolio](https://suryanshranjan.me) · [LinkedIn](https://linkedin.com/in/suryanshranjan) · [Email](mailto:suryanshranjan21@gmail.com)
