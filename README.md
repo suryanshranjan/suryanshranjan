@@ -31,7 +31,7 @@ I work in Python, TypeScript, JavaScript, and Java. BarterNow uses React, Next.j
 <summary>Experience and education</summary>
 
 - **BarterNow** · Founding engineer and sales lead · Dec 2025–present. My work includes the PostgreSQL data model, sponsorship reporting, deployment pipelines, and tools that connect AI assistants to product data.
-- **Autodesk** · Software Engineer · Jul 2026–present. Placed second in an internal hackathon with a gesture- and voice-controlled interface.
+- **Autodesk** · Software Engineer · Jul–Nov 2026. Placed second in an internal hackathon with a gesture- and voice-controlled interface.
 - **Contral.ai** · Strategic Advisor · Jan–Jul 2026. Advised the team building an AI coding environment that teaches as you work. [Contral](https://contral.ai)
 - **SalesCode.ai** · Business Analyst · Jun–Nov 2025. Analysed CRM data for Coca-Cola India and built SQL and Power BI reporting for consumer-goods teams.
 - **ABES Engineering College** · B.Tech in Computer Science & Engineering · 2026.
