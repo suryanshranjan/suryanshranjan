@@ -1,12 +1,12 @@
 # Suryansh Ranjan
 
-**Founding Engineer | Software Engineer | Product Builder**
+**Co-founder | Software Engineer | Product Builder**
 
 I started building BarterNow after closing sponsorships for college events. I wanted brands and organisers to be able to look at one agreement and see what had actually been delivered.
 
 ## Current ventures
 
-**BarterNow · Founding Engineer**  
+**BarterNow · Co-founder**  
 I build our AI-powered youth marketing platform and work directly with sponsors. Brands can find events that fit their audience, agree on terms, pay organisers, and review proof of delivery. We’re bringing online creator campaigns into the same workspace as offline sponsorships. [Product](https://barternow.in/) · [Creator early access](https://barternow.in/creators/early-access)
 
 **Hive · Telegram-first AI assistant**  
@@ -30,7 +30,7 @@ I work in Python, TypeScript, JavaScript, and Java. BarterNow uses React, Next.j
 <details>
 <summary>Experience and education</summary>
 
-- **BarterNow** · Founding engineer and sales lead · Dec 2025–present. My work includes the PostgreSQL data model, sponsorship reporting, deployment pipelines, and tools that connect AI assistants to product data.
+- **BarterNow** · Co-founder, engineering and sales · Dec 2025–present. My work includes the PostgreSQL data model, sponsorship reporting, deployment pipelines, and tools that connect AI assistants to product data.
 - **Autodesk** · Software Engineer · Jul–Nov 2026. Placed second in an internal hackathon with a gesture- and voice-controlled interface.
 - **Contral.ai** · Strategic Advisor · Jan–Jul 2026. Advised the team building an AI coding environment that teaches as you work. [Contral](https://contral.ai)
 - **SalesCode.ai** · Business Analyst · Jun–Nov 2025. Analysed CRM data for Coca-Cola India and built SQL and Power BI reporting for consumer-goods teams.
